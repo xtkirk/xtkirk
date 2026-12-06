@@ -1,6 +1,5 @@
 <p align="left">
-    👋 Oi, eu sou Isaias Lopes 
-  Atualmentu cursando Engenharia de software.
+    👋 Oi! Meu nome é Isaias Lopes, sou Engenheiro de Software em formação.
 </p>
 
 <p align="left">
