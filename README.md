@@ -1,16 +1,15 @@
-## Hi there 👋
+# Oi, eu sou Isaias Lopes 👋
 
-<!--
-**xtkirk/xtkirk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Engenharia de Software (2º semestre) em busca de estágio.
+Programo principalmente em Python e tenho interesse em cibersegurança.
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias
+Python · Git · GitHub · Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Estudando agora
+- Fundamentos de segurança da informação
+- Estruturas de dados e algoritmos
+
+## 📫 Contato
+<a href="mailto:isaiaslopes.1904@gmail.com"><img src="https://img.shields.io/badge/Gmail-FF0000?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+<a href="https://www.linkedin.com/in/isaias-lopes-2418a6401/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
