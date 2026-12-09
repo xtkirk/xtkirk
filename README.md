@@ -3,7 +3,7 @@
 </p>
 
 <p align="left">
-  🐍 <strong>Linguagens:</strong> Python(automação, manipulação de dados) | MySQL (Manipulação de dados) 
+  🐍 <strong>Linguagens:</strong> Python | MySQL
 </p>
 
 <p align="left">
